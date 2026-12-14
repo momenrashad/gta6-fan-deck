@@ -2,6 +2,10 @@
 
 ![Cover](cover.jpg)
 
+> **Experimental test.** This deck is a test run of a workflow for building "3D" PowerPoint decks: every slide
+> is a cinematic animation (3D renders, animated cut-outs, light effects and sound), with real, editable
+> PowerPoint text on top. GTA VI was picked as the test subject. It is not a finished product.
+
 A 7-slide animated PowerPoint. Every slide is a short animation, with real, editable text fading in on top.
 
 | File | What it is |
